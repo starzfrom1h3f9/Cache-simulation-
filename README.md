@@ -24,7 +24,7 @@ Both values can be changed with the `BLOCK_SIZE` and `CACHE_LINES` constants at 
 Requires Python 3.6 or newer, with no external libraries.
 
 ```
-python cache_simulator.py
+python cache-simulator.py
 ```
 
 The program runs every trace on every cache type with every policy and prints a table for each trace.
